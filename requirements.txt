@@ -1,0 +1,11 @@
+# Reproduce all results (seed 0). Python 3.11+ (tested on 3.14).
+#   py -m pip install -r requirements.txt
+#   py sims/study.py            # Theorems 1-3 simulation -> sims/figs/study_main.png
+#   py sims/realdata.py         # Engel real-data illustration -> sims/figs/realdata.png
+#   py sims/asymptotics_checks.py   # Theorem 3 mechanism checks
+# LaTeX (MiKTeX/TeX Live):  cd paper && latexmk -pdf main.tex && latexmk -pdf supplement.tex
+numpy>=2.0
+scipy>=1.13
+statsmodels>=0.14
+matplotlib>=3.8
+pandas>=2.0
